@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite it using the metadata below."
+title: "MODB: ParetoDuel-Elim"
+type: software
+authors:
+  - given-names: Ji
+    family-names: Cheng
+  - given-names: Song
+    family-names: Lai
+  - given-names: Tingli
+    family-names: Xie
+  - given-names: Xufeng
+    family-names: Huang
+repository-code: "https://github.com/jicheng9617/MODB"
