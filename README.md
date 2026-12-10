@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/paretoduel-workflow.png" alt="Schematic of ParetoDuel-Elim. Query two arms on one objective, check dominance using confidence bounds, and return the surviving Pareto candidates." width="900">
+  <img src="assets/modb-graphical-abstract.png" alt="Schematic of ParetoDuel-Elim. Query two arms on one objective, check dominance using confidence bounds, and return the surviving Pareto candidates." width="900">
 </p>
 
 Identify Pareto candidates from noisy comparisons. Each query asks which of two arms performs better on one objective. **ParetoDuel-Elim** updates confidence bounds in both directions and focuses later queries on comparisons that can still change a dominance decision.
