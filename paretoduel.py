@@ -70,7 +70,7 @@ def identify_pareto(
     """Run ParetoDuel-Elim on zero-based arm and objective IDs.
 
     Each duel(i, j, objective) returns 1 if i wins and 0 if j wins.
-    The oracle supplies independent Bernoulli draws for each queried coordinate.
+    The oracle supplies independent Bernoulli draws with fixed, reciprocal probabilities.
     A budget-limited result may still contain unresolved dominance relations.
     """
     if any(type(size) is not int or size < 1 for size in (num_arms, num_objectives)):

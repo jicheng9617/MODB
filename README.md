@@ -30,7 +30,7 @@ The seeded demo compares four arms on two objectives and certifies candidates **
 
 ## Use your own comparisons
 
-Pass a callback `duel(i, j, objective)` that returns `1` if arm `i` wins and `0` if arm `j` wins. Arm and objective indices start at zero. The statistical model assumes independent Bernoulli observations for each queried coordinate.
+Pass a callback `duel(i, j, objective)` that returns `1` if arm `i` wins and `0` if arm `j` wins. Arm and objective indices start at zero. The statistical model assumes independent Bernoulli observations with fixed, reciprocal win probabilities. Reversing the order of the arms changes a win probability `p` to `1 - p`.
 
 ~~~python
 from paretoduel import identify_pareto
