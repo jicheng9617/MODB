@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="paper/MODB_full_paper.pdf">Extended paper (PDF)</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#use-your-own-comparisons">Python API</a> ·
   <a href="#evaluate-your-own-method">Test a method</a> ·
@@ -85,6 +86,8 @@ Use the [example policy](examples/budget_only.py) as a starting point. You can s
 Eliminated arms remain eligible to challenge surviving candidates.
 
 ## Paper experiments
+
+The full extended version of the paper—including complete upper- and lower-bound proofs, hard-family constructions, and supplementary diagnostic tables (Appendices A–D)—is available in [`paper/MODB_full_paper.pdf`](paper/MODB_full_paper.pdf) (LaTeX source in [`paper/`](paper/)).
 
 `experiments/reproduce.py` runs the configurations reported in the paper. The [experiment guide](experiments/README.md) lists seeds, baseline parameters, output files, and differences between historical and current reruns.
 
