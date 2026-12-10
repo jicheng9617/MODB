@@ -1,0 +1,5 @@
+candidate,quality,latency_ms
+accurate,0.96,140
+balanced,0.91,95
+fast,0.85,60
+legacy,0.80,125

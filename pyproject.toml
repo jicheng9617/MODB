@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modb-paretoduel"
+version = "0.1.0"
+description = "Identify Pareto candidates from objective-wise duels"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {file = "LICENSE"}
+authors = [
+    {name = "Ji Cheng"},
+    {name = "Song Lai"},
+    {name = "Tingli Xie"},
+    {name = "Xufeng Huang"},
+]
+
+[project.urls]
+Repository = "https://github.com/jicheng9617/MODB"
+
+[tool.setuptools]
+py-modules = ["paretoduel"]
