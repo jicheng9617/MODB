@@ -1,7 +1,7 @@
-<h1 align="center">MODB</h1>
+<h1 align="center">Multi-Objective Dueling Bandits</h1>
 
 <p align="center">
-  <strong>AAAI 2027</strong> · <strong>ParetoDuel-Elim</strong> · Python
+  <strong>AAAI 2027</strong>
 </p>
 
 <p align="center">
@@ -13,12 +13,45 @@
 </p>
 
 <p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#paper-experiments">Paper experiments</a> ·
+  <a href="#citation">Citation</a> ·
+  <a href="LICENSE">MIT License</a>
+</p>
+
+<p align="center">
   <img src="assets/paretoduel-workflow.png" alt="ParetoDuel-Elim workflow. Query two arms on one objective, update reciprocal confidence bounds, then eliminate the candidate, rule out the challenger, or sample again." width="900">
 </p>
 
-Identify Pareto candidates from noisy comparisons. Each query asks which of two arms performs better on one objective. **ParetoDuel-Elim** uses the answer to update confidence bounds in both directions and focuses later queries on comparisons that can still change a dominance decision.
+Identify Pareto candidates from noisy comparisons. Each query asks which of two arms performs better on one objective. **ParetoDuel-Elim** updates confidence bounds in both directions and focuses later queries on comparisons that can still change a dominance decision.
 
 ## Quick start
+
+With Python 3.8 or later, clone the repository and run the experiment smoke test. It exercises ParetoDuel-Elim and the random-objective baseline and writes per-seed results.
+
+~~~sh
+git clone https://github.com/jicheng9617/MODB.git
+cd MODB
+python experiments/reproduce.py smoke
+~~~
+
+## Paper experiments
+
+Each command runs an experiment preset. The [experiment guide](experiments/README.md) lists baseline settings, seeds, output files, and differences between historical and current reruns.
+
+| Experiment | Preset |
+| --- | --- |
+| Controlled front-size hard family | `python experiments/reproduce.py controlled` |
+| ZDT1, ZDT2, DTLZ2, and WFG1 | `python experiments/reproduce.py moo` |
+| HW-NAS-Bench FBNet | `python experiments/reproduce.py hw-nas` |
+| HelpSteer2 | `python experiments/reproduce.py helpsteer2` |
+| MovieLens | `python experiments/reproduce.py movielens` |
+| LLM-judge pilot | `python experiments/reproduce.py llm` |
+| Appendix diagnostics | `python experiments/reproduce.py appendix` |
+
+The presets use the standard library. See the [archived per-seed results](experiments/reference), [data and rebuild instructions](data/README.md), and [offline replay and live collection protocol](experiments/llm-judge.md).
+
+## Quick algorithm demo
 
 From the repository root, run the demo with Python 3.8 or later. It uses only the standard library.
 
@@ -60,4 +93,17 @@ When `result.certified` is `True`, the algorithm has resolved all challenges to 
 
 ## Citation
 
-For citation metadata, see [CITATION.cff](CITATION.cff).
+~~~bibtex
+@inproceedings{cheng2027modb,
+  title     = {Multi-Objective Dueling Bandits for Fixed-Confidence Pareto Set Identification},
+  author    = {Cheng, Ji and Lai, Song and Xie, Tingli and Huang, Xufeng},
+  booktitle = {AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}
+~~~
+
+Software citation metadata is available in [CITATION.cff](CITATION.cff).
+
+## License
+
+The software is available under the [MIT License](LICENSE). The [dataset guide](data/README.md#sources-and-terms) lists the terms for each third-party dataset.

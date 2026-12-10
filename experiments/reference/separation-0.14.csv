@@ -1,0 +1,6 @@
+instance,generator,benchmark,method,K,D,W,W_requested,epsilon,gamma,samples,stopped,precision,recall,bracket_ok,missing_true_pareto,outside_safe_pareto,output_size,safe_pareto_size,normalized_complexity,run_seed,radius_scale,paretoduel_pair_strategy,paretoduel_objective_priority
+hard_width_K8_D8_W4,hard_width,,paretoduel,8,8,4,4,0.02,0.14,5336,1,1.0,1.0,1,0,0,4,4,1.7430933333333338,0,0.75,certificate,nonworse
+hard_width_K8_D8_W4,hard_width,,paretoduel,8,8,4,4,0.02,0.14,5697,1,1.0,1.0,1,0,0,4,4,1.8610200000000003,1,0.75,certificate,nonworse
+hard_width_K8_D8_W4,hard_width,,paretoduel,8,8,4,4,0.02,0.14,5682,1,1.0,1.0,1,0,0,4,4,1.8561200000000004,2,0.75,certificate,nonworse
+hard_width_K8_D8_W4,hard_width,,paretoduel,8,8,4,4,0.02,0.14,7297,1,1.0,1.0,1,0,0,4,4,2.383686666666667,3,0.75,certificate,nonworse
+hard_width_K8_D8_W4,hard_width,,paretoduel,8,8,4,4,0.02,0.14,6274,1,1.0,1.0,1,0,0,4,4,2.0495066666666673,4,0.75,certificate,nonworse
